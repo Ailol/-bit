@@ -27,3 +27,7 @@ k'bit{
 <img width="1109" height="650" alt="KongoLioStyleHelpsToDraw drawio" src="https://github.com/user-attachments/assets/ad75d876-bab7-4cf2-9565-4bc108600c57" />
 </div>
 
+
+## Kante ' faktorz
+
+[edle'delerz faktor · retention, decay and conservation](kante.md)
