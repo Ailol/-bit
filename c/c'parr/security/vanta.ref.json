@@ -1,0 +1,11 @@
+{
+  "format": "cparr-reference-v1",
+  "repository": "Ailol/TheFoundry",
+  "commit": "c9834e9e4a96956bc6287904c6adfc8254623b7d",
+  "path": "The sentry/README.md",
+  "git_blob": "20fc722bb9b93710a3d3391108f7713df8239279",
+  "sha256_utf8": "ec9356e54f537bfd9f135cabb250d0c05f945f7eb23df67ce5064cd6dc9b6228",
+  "access": "reference-only",
+  "automatic_fetch": false,
+  "automatic_execution": false
+}
