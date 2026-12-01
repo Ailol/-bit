@@ -5,7 +5,12 @@
  <h6>The best <div> <sub> <img width="15" height="15" alt="image" src="https://github.com/user-attachments/assets/f7f8530d-22f0-498b-bb68-01465f68ca07" /> </sub></div> last forever</h6>
 </div>
 
-                                                  suga is transparent, spicy is proscezik
+```
+s'bit[♡]{
+   suga' signal quant is "yep."
+   spicy' signal is "wait why did i do that" 
+}
+```
 
 
 <div align="center">
