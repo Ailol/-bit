@@ -1,7 +1,7 @@
-# h'bit · happy bits 💛
+# h'bit · happy bits 💛 <folding moment>
+
 
 ![Precompacted throughput: 11.37B modeled TLC cells/s; speedup: 62.81× against scalar baseline.](happy-bits.svg)
-
 A colouring style for presenting a verified benchmark: a short label, a large result, and its unit or baseline. Keep the meaning readable without colour.
 
 | Colour | Token | Use |
