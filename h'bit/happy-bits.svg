@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="260" viewBox="0 0 760 260" role="img" aria-labelledby="title desc">
+<title id="title">h'bit · happy bits</title>
+<desc id="desc">Precompacted throughput: 11.37 billion modeled TLC cells per second. Speedup: 62.81 times relative to scalar baseline. CPU-resident simulation.</desc>
+<rect x="1" y="1" width="758" height="258" rx="16" fill="#080809" stroke="#25262a"/>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif">
+<text x="28" y="35" fill="#DFBD78" font-size="14" letter-spacing="2">h'bit · happy bits</text>
+<path d="M28 53H732 M380 72V183 M28 199H732" stroke="#25262a"/>
+<text x="28" y="84" fill="#A7A5BF" font-size="15">Precompacted throughput</text>
+<text x="28" y="139" fill="#83B9CD" font-size="48" font-weight="650">11.37B/s</text>
+<text x="28" y="172" fill="#A7A5BF" font-size="15">Modeled TLC cells</text>
+<text x="405" y="84" fill="#A7A5BF" font-size="15">Speedup</text>
+<text x="405" y="139" fill="#DFBD78" font-size="48" font-weight="650">62.81×</text>
+<text x="405" y="172" fill="#A7A5BF" font-size="15">Against scalar baseline</text>
+<text x="28" y="224" fill="#A7A5BF" font-size="12">Elektrikal · [=] · CPU-resident logical levels</text>
+<text x="732" y="224" text-anchor="end" fill="#F5F2EB" font-size="12">1,835,136 checks PASS</text>
+</g></svg>
